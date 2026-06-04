@@ -1,0 +1,44 @@
+pairs:
+- BTC/USDT
+- ETH/USDT
+- SOL/USDT
+- XRP/USDT
+- XMR/USDT
+- DOGE/USDT
+- ADA/USDT
+- LINK/USDT
+- LTC/USDT
+- AVAX/USDT
+scan_interval_seconds: 300
+web_port: 8082
+telegram:
+  enabled: true
+  bot_name: SignalScanner_V1_Bot
+  token: "YOUR_TOKEN_HERE"
+  chat_id: "YOUR_CHAT_ID_HERE"
+alerts:
+  max_per_hour: 3
+  max_per_day: 20
+  dedupe_minutes: 120
+  rsi_extreme_low: 20
+  rsi_extreme_high: 80
+  volume_spike_multiplier: 4.0
+  price_change_extreme_pct: 7.0
+  convergence_min_signals: 3
+signals:
+  rsi_period: 14
+  ema_periods:
+  - 20
+  - 50
+  - 200
+  bbands_period: 20
+  bbands_std: 2.0
+  atr_period: 14
+  volume_lookback: 20
+ai_summary:
+  enabled: true
+  ollama_model: llama3.2:3b
+  ollama_url: http://127.0.0.1:11434
+  timeout_seconds: 30
+  temperature: 0.3
+  on_demand_only: true
